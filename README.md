@@ -1,0 +1,1 @@
+執行train.py，產生stage1與stage2的model，然後就可以執行run_demo.py了
