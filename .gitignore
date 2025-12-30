@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+law_env/
+env/
+venv/
+.env
+tome_stage1_model/
+tome_stage2_model/
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
